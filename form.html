@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Review Form</title>
+  <meta name="description" content="Share a product review: rating, installation date and useful features.">
+  <meta name="author" content="Baraka Shadrack Were">
+  <link rel="stylesheet" href="styles/form.css">
+  <script src="scripts/form.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Product Review</h1>
+  </header>
+  <main>
+    <form action="review.html" method="get">
+      <label for="product">Product Name</label>
+      <select id="product" name="product" required>
+        <option value="" disabled selected>Select a Product ...</option>
+      </select>
+
+      <fieldset>
+        <legend>Overall Rating</legend>
+        <div class="rating">
+          <label for="rating1"><span aria-hidden="true">&#9733;</span>
+            <input type="radio" id="rating1" name="rating" value="1" aria-label="1 star" required></label>
+          <label for="rating2"><span aria-hidden="true">&#9733;&#9733;</span>
+            <input type="radio" id="rating2" name="rating" value="2" aria-label="2 stars" required></label>
+          <label for="rating3"><span aria-hidden="true">&#9733;&#9733;&#9733;</span>
+            <input type="radio" id="rating3" name="rating" value="3" aria-label="3 stars" required></label>
+          <label for="rating4"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;</span>
+            <input type="radio" id="rating4" name="rating" value="4" aria-label="4 stars" required></label>
+          <label for="rating5"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <input type="radio" id="rating5" name="rating" value="5" aria-label="5 stars" required></label>
+        </div>
+      </fieldset>
+
+      <label for="installed">Date of Installation</label>
+      <input type="date" id="installed" name="installed" required>
+
+      <fieldset class="features">
+        <legend>Useful Features <span class="optional">(check all that apply)</span></legend>
+        <label for="durability"><input type="checkbox" id="durability" name="features" value="durability"> Durability</label>
+        <label for="ease"><input type="checkbox" id="ease" name="features" value="ease"> Ease of Use</label>
+        <label for="performance"><input type="checkbox" id="performance" name="features" value="performance"> Performance</label>
+        <label for="design"><input type="checkbox" id="design" name="features" value="design"> Design</label>
+      </fieldset>
+
+      <label for="review">Written Review <span class="optional">(optional)</span></label>
+      <textarea id="review" name="review" rows="5"></textarea>
+
+      <label for="username">Your Name <span class="optional">(optional)</span></label>
+      <input type="text" id="username" name="username" autocomplete="name">
+
+      <input type="submit" value="Post Review">
+    </form>
+  </main>
+  <footer>
+    <p>&copy;<span id="currentyear"></span> Baraka Shadrack Were &middot; Tanzania</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>
