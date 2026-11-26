@@ -19,3 +19,17 @@ input[type="submit"]:hover, .button:hover { background: var(--dark); }
 :focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
 .confirm { text-align: center; }
 footer p { margin: 0; }
+@media (min-width: 600px) {
+  main {
+    margin-top: 2rem;
+    max-width: 38rem;
+  }
+
+  form {
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
