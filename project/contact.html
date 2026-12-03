@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tzco Software Development | Contact</title>
+    <meta name="description" content="Contact Tzco and request a quote for a website, mobile app, custom software or IT support in Tanzania.">
+    <meta name="author" content="Baraka Shadrack Were">
+    <link rel="icon" href="images/logo.jpeg" type="image/webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/data.js" defer></script>
+    <script src="scripts/contact.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.jpeg" alt="" width="115" height="60">
+            <span>Tzco</span>
+        </a>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu &#9776;</button>
+        <nav id="main-nav" aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+        <button id="theme-button" type="button" aria-pressed="false">Dark mode</button>
+    </header>
+
+    <main>
+        <section>
+            <h1>Contact and quote request</h1>
+            <p>Tell us about your project and we will reply with a clear plan. If you used the pricing calculator, your estimate is added to your request.</p>
+        </section>
+
+        <section class="contact">
+            <form id="quote-form" class="form" novalidate>
+                <div class="field">
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="error-name">
+                    <p id="error-name" class="error"></p>
+                </div>
+                <div class="field">
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="error-email">
+                    <p id="error-email" class="error"></p>
+                </div>
+                <div class="field">
+                    <label for="phone">Phone number (optional)</label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+255 700 000 000" aria-describedby="error-phone">
+                    <p id="error-phone" class="error"></p>
+                </div>
+                <div class="field">
+                    <label for="service">Main service you need</label>
+                    <select id="service" name="service" required aria-describedby="error-service">
+                        <option value="">Choose a service</option>
+                        <option value="web">Web Development</option>
+                        <option value="mobile">Mobile Apps</option>
+                        <option value="custom">Custom Software</option>
+                        <option value="support">IT Support</option>
+                        <option value="unsure">I am not sure yet</option>
+                    </select>
+                    <p id="error-service" class="error"></p>
+                </div>
+                <div class="field">
+                    <label for="details">Project details</label>
+                    <textarea id="details" name="details" rows="5" required aria-describedby="error-details"></textarea>
+                    <p id="error-details" class="error"></p>
+                </div>
+                <div id="estimate-summary" class="estimate" aria-live="polite"></div>
+                <button class="button" type="submit">Save quote request</button>
+                <p id="form-message" class="message" role="status"></p>
+            </form>
+
+            <aside aria-label="Contact details and saved requests">
+                <h2>Contact Tzco</h2>
+                <address>
+                    <p>Tanzania<br>
+                    Phone and WhatsApp: +255 747 072 438<br>
+                    Email: <a href="mailto:tech@tzco.software">tech@tzco.software</a></p>
+                </address>
+                <h2>Your saved requests</h2>
+                <p>Requests are stored only in this browser. They are not sent anywhere.</p>
+                <ul id="requests" class="requests"></ul>
+                <button id="clear-requests" type="button">Clear saved requests</button>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Tzco Software Development, Tanzania</p>
+        <p>Last modified: <span id="modified"></span></p>
+        <p><a href="contact.html">Contact us</a> | <a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tzco Software Development | Portfolio</title>
+    <meta name="description" content="Sample websites, mobile apps and custom software projects by Tzco. Filter the projects by type.">
+    <meta name="author" content="Baraka Shadrack Were">
+    <link rel="icon" href="images/logo.jpeg" type="image/webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/data.js" defer></script>
+    <script src="scripts/portfolio.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.jpeg" alt="" width="115" height="60">
+            <span>Tzco</span>
+        </a>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu &#9776;</button>
+        <nav id="main-nav" aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html" aria-current="page">Portfolio</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <button id="theme-button" type="button" aria-pressed="false">Dark mode</button>
+    </header>
+
+    <main>
+        <section>
+            <h1>Portfolio</h1>
+            <p>These concept projects show the kinds of solutions we can build. Choose a type to filter the list.</p>
+            <div class="filters" role="group" aria-label="Filter projects by type">
+                <button type="button" data-type="All" aria-pressed="true">All</button>
+                <button type="button" data-type="Website" aria-pressed="false">Websites</button>
+                <button type="button" data-type="Mobile app" aria-pressed="false">Mobile apps</button>
+                <button type="button" data-type="Custom software" aria-pressed="false">Custom software</button>
+            </div>
+            <p id="count" aria-live="polite"></p>
+            <div id="projects" class="grid projects"></div>
+            <noscript><p>Please turn on JavaScript to see and filter the projects.</p></noscript>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Tzco Software Development, Tanzania</p>
+        <p>Last modified: <span id="modified"></span></p>
+        <p><a href="contact.html">Contact us</a> | <a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

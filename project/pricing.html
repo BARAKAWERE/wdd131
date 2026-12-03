@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tzco Software Development | Pricing</title>
+    <meta name="description" content="Tzco packages and a price calculator in Tanzanian shillings for websites, mobile apps, custom software and IT support.">
+    <meta name="author" content="Baraka Shadrack Were">
+    <link rel="icon" href="images/logo.jpeg" type="image/webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/data.js" defer></script>
+    <script src="scripts/pricing.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.jpeg" alt="" width="115" height="60">
+            <span>Tzco</span>
+        </a>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu &#9776;</button>
+        <nav id="main-nav" aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="pricing.html" aria-current="page">Pricing</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <button id="theme-button" type="button" aria-pressed="false">Dark mode</button>
+    </header>
+
+    <main>
+        <section>
+            <h1>Pricing</h1>
+            <p>Prices are in Tanzanian shillings. Choose a package, then use the calculator to see an estimate for the services you need.</p>
+            <h2>Packages</h2>
+            <div id="packages" class="grid packages"></div>
+            <noscript><p>Please turn on JavaScript to see the packages.</p></noscript>
+        </section>
+
+        <section>
+            <h2>Price calculator</h2>
+            <form id="estimate-form" class="form">
+                <fieldset>
+                    <legend>Services you need</legend>
+                    <label class="check" for="service-web"><input id="service-web" type="checkbox" name="services" value="web"> Web Development</label>
+                    <label class="check" for="service-mobile"><input id="service-mobile" type="checkbox" name="services" value="mobile"> Mobile Apps</label>
+                    <label class="check" for="service-custom"><input id="service-custom" type="checkbox" name="services" value="custom"> Custom Software</label>
+                    <label class="check" for="service-support"><input id="service-support" type="checkbox" name="services" value="support"> IT Support</label>
+                </fieldset>
+                <div class="field">
+                    <label for="package">Package</label>
+                    <select id="package" name="package">
+                        <option value="basic">Basic</option>
+                        <option value="standard">Standard</option>
+                        <option value="premium">Premium</option>
+                    </select>
+                </div>
+                <div id="estimate" class="estimate" aria-live="polite"></div>
+                <button id="save-estimate" class="button" type="button">Save estimate and request a quote</button>
+                <p id="estimate-message" class="message" role="status"></p>
+            </form>
+            <p>The estimate is a guide. The final price depends on the scope we agree together.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Tzco Software Development, Tanzania</p>
+        <p>Last modified: <span id="modified"></span></p>
+        <p><a href="contact.html">Contact us</a> | <a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

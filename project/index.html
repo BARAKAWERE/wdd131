@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tzco Software Development | Home</title>
+    <meta name="description" content="Tzco builds websites, mobile apps and custom software, and provides IT support for businesses in Tanzania.">
+    <meta name="author" content="Baraka Shadrack Were">
+    <link rel="icon" href="images/logo.jpeg" type="image/webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/data.js" defer></script>
+    <script src="scripts/home.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/logo.jpeg" alt="" width="115" height="60">
+            <span>Tzco</span>
+        </a>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu &#9776;</button>
+        <nav id="main-nav" aria-label="Main">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <button id="theme-button" type="button" aria-pressed="false">Dark mode</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div>
+                <h1>Build your next idea with Tzco</h1>
+                <p>We design websites, mobile apps and custom software for businesses in Tanzania.</p>
+                <a class="button" href="contact.html">Request a Quote</a>
+            </div>
+            <img src="images/hero.svg" alt="Illustration of a website on a laptop screen" width="400" height="250">
+        </section>
+
+        <section>
+            <h2>Technology that fits your business</h2>
+            <p>Tzco helps shops, schools, organizations and growing companies solve everyday problems with software. We listen to what you need, explain your options in plain language and build a solution your team can use with confidence.</p>
+        </section>
+
+        <section>
+            <h2>Our Services</h2>
+            <div id="services" class="grid services"></div>
+            <p><a href="services.html">See services and prices</a></p>
+        </section>
+
+        <section>
+            <h2>Featured Sample Projects</h2>
+            <p>These concept projects show the kinds of solutions we can build.</p>
+            <div id="projects" class="grid projects"></div>
+            <p><a href="portfolio.html">Browse all projects</a></p>
+        </section>
+
+        <section class="call">
+            <h2>Ready to start?</h2>
+            <p>Tell us about your project and ask for a quote.</p>
+            <a class="button" href="contact.html">Contact Tzco</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Tzco Software Development, Tanzania</p>
+        <p>Last modified: <span id="modified"></span></p>
+        <p><a href="contact.html">Contact us</a> | <a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>
